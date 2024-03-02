@@ -1,0 +1,1 @@
+Thank you for choosing Emas App 2!
